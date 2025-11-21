@@ -1,0 +1,7 @@
+{
+  "name": "Gemini API Diagnostics v2",
+  "description": "A comprehensive suite to test and diagnose Google Gemini API capabilities including Text, Image, Audio, and Video generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
